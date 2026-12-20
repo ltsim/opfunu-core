@@ -75,7 +75,7 @@ class Ackley02(FuncBenchmark):
     """
 
     name = "Ackley 02"
-    latex_formula = r"f_{\text{Ackley02}(x) = -200 e^{-0.02 \sqrt{x_1^2 + x_2^2}}"
+    latex_formula = r"f_{\text{Ackley02}}(x) = -200 e^{-0.02 \sqrt{x_1^2 + x_2^2}}"
     latex_formula_dimension = r"d = 2"
     latex_formula_bounds = r"x_i \in [-32.0, 32.0], \forall i \in \llbracket 1, d\rrbracket"
     latex_formula_global_optimum = r"f(0, ..., 0) = -200"
